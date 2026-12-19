@@ -1,0 +1,369 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14251e">
+<title>World Food Recipes | Discover the World</title>
+<style>
+:root {
+  --green:#14251e;
+  --green2:#263e32;
+  --cream:#f8f6ef;
+  --gold:#d8ae70;
+  --muted:#85877d;
+  --white:#fff;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--cream);color:var(--green);
+  font-family:Arial,sans-serif;
+}
+button,input{font:inherit}
+button{cursor:pointer}
+header{
+  background:var(--green);color:white;
+  padding:22px 20px 30px;
+}
+.topbar{
+  display:flex;justify-content:space-between;
+  align-items:center;max-width:1100px;margin:auto;
+}
+.brand{font-size:21px;font-weight:800;letter-spacing:-.5px}
+.brand span{color:var(--gold)}
+.top-label{font-size:10px;letter-spacing:3px;color:#c7c9b9}
+.hero{
+  max-width:1100px;margin:32px auto 0;
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:25px;align-items:center;
+}
+.eyebrow{
+  color:var(--gold);letter-spacing:3px;
+  font-size:11px;font-weight:bold;
+}
+.hero h1{
+  font-family:Georgia,serif;font-weight:normal;
+  font-size:clamp(36px,6vw,65px);
+  line-height:1.08;margin:15px 0;
+}
+.hero h1 em{color:var(--gold)}
+.hero p{color:#d0d7cf;line-height:1.7;font-size:14px}
+.hero-img{
+  height:270px;width:100%;object-fit:cover;
+  border-radius:5px 70px 5px 5px;
+}
+.search-wrap{
+  max-width:1100px;margin:22px auto 0;
+  display:flex;background:white;border-radius:5px;
+  padding:5px;gap:5px;
+}
+.search-wrap input{
+  flex:1;min-width:0;border:0;padding:13px;
+  outline:none;color:#263e32;
+}
+.search-wrap button,.gold-btn{
+  border:0;background:var(--gold);
+  color:var(--green);padding:12px 20px;
+  font-weight:bold;border-radius:4px;
+}
+main{max-width:1100px;margin:auto;padding:28px 18px}
+.section-head{
+  display:flex;justify-content:space-between;
+  align-items:end;gap:10px;margin:25px 0 15px;
+}
+.section-head h2{
+  font-family:Georgia,serif;font-weight:normal;
+  font-size:28px;margin:5px 0;
+}
+.section-head small{color:var(--muted)}
+.countries{
+  display:flex;gap:10px;overflow-x:auto;
+  padding:5px 0 18px;
+}
+.country{
+  background:white;border:1px solid #e8e5dc;
+  padding:12px 16px;border-radius:30px;
+  white-space:nowrap;color:var(--green);
+}
+.country.active{background:var(--green);color:white}
+.grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:17px;
+}
+.card{
+  background:white;overflow:hidden;
+  border-radius:7px;position:relative;
+  box-shadow:0 5px 20px #14251e0b;
+  transition:transform .2s;
+}
+.card:active{transform:scale(.98)}
+.card img{
+  display:block;width:100%;height:175px;
+  object-fit:cover;background:#e6e2d7;
+}
+.card-info{padding:13px}
+.card-info h3{
+  font-family:Georgia,serif;font-size:17px;
+  font-weight:normal;margin:0 0 8px;
+}
+.card-info p{font-size:11px;color:var(--muted);margin:0}
+.heart{
+  position:absolute;right:10px;top:10px;
+  width:35px;height:35px;border:0;
+  border-radius:50%;background:white;
+  color:#a64c43;font-size:19px;
+}
+.tag{
+  display:inline-block;font-size:10px;
+  color:#896b43;background:#f5eddf;
+  padding:5px 8px;margin-bottom:8px;
+}
+#status{color:var(--muted);padding:20px 0;text-align:center}
+#detail{
+  display:none;background:white;
+  padding:20px;margin-bottom:25px;
+  border-radius:8px;
+}
+#detail img{width:100%;max-height:360px;object-fit:cover}
+#detail h2{font-family:Georgia,serif;font-weight:normal;font-size:30px}
+#detail p{line-height:1.8;color:#555}
+#detail li{padding:7px 0;border-bottom:1px solid #eee}
+.back{
+  background:var(--green);color:white;
+  padding:11px 16px;border:0;margin-bottom:15px;
+}
+.tabs{
+  display:flex;gap:20px;border-bottom:1px solid #eee;
+  margin:15px 0;
+}
+.tabs button{
+  background:none;border:0;padding:12px 0;
+  color:var(--muted);
+}
+.tabs button.active{
+  color:var(--green);border-bottom:2px solid var(--gold);
+}
+footer{
+  background:var(--green);color:white;
+  padding:35px 20px;text-align:center;
+  margin-top:40px;
+}
+footer strong{font-family:Georgia,serif;font-size:22px}
+footer p{color:#b9c5ba;font-size:12px;line-height:1.7}
+@media(max-width:650px){
+  .hero{grid-template-columns:1fr;gap:15px;margin-top:25px}
+  .hero-img{height:190px;border-radius:5px 45px 5px 5px}
+  .hero h1{font-size:42px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .card img{height:135px}
+  .card-info h3{font-size:15px}
+  main{padding:20px 13px}
+}
+@media(min-width:900px){.card img{height:220px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="topbar">
+    <div class="brand">WORLD <span>FOOD.</span></div>
+    <div class="top-label">A WORLD OF FLAVORS</div>
+  </div>
+
+  <div class="hero">
+    <div>
+      <div class="eyebrow">DISCOVER • COOK • ENJOY</div>
+      <h1>Taste the <em>World.</em></h1>
+      <p>Explore authentic recipes, discover new cultures and bring the world's finest flavors into your kitchen.</p>
+    </div>
+    <img class="hero-img"
+      src="https://images.unsplash.com/photo-1547592180-85f173990554?w=1000"
+      alt="Beautiful international food">
+  </div>
+
+  <div class="search-wrap">
+    <input id="search" placeholder="Search dishes, ingredients...">
+    <button onclick="searchRecipes()">SEARCH</button>
+  </div>
+</header>
+
+<main>
+  <section id="detail"></section>
+
+  <div class="section-head">
+    <div>
+      <small>YOUR CULINARY JOURNEY</small>
+      <h2>Explore Cuisines</h2>
+    </div>
+  </div>
+
+  <div class="countries" id="countries">
+    <button class="country active" onclick="category('All',this)">🌍 All</button>
+    <button class="country" onclick="category('Italian',this)">🇮🇹 Italian</button>
+    <button class="country" onclick="category('Mexican',this)">🇲🇽 Mexican</button>
+    <button class="country" onclick="category('Indian',this)">🇮🇳 Indian</button>
+    <button class="country" onclick="category('Chinese',this)">🇨🇳 Chinese</button>
+    <button class="country" onclick="category('Turkish',this)">🇹🇷 Turkish</button>
+    <button class="country" onclick="category('Japanese',this)">🇯🇵 Japanese</button>
+    <button class="country" onclick="category('Thai',this)">🇹🇭 Thai</button>
+    <button class="country" onclick="category('French',this)">🇫🇷 French</button>
+    <button class="country" onclick="category('Greek',this)">🇬🇷 Greek</button>
+    <button class="country" onclick="favoritesPage(this)">♥ Favorites</button>
+  </div>
+
+  <div class="section-head">
+    <div>
+      <small>HANDPICKED FOR FOOD LOVERS</small>
+      <h2 id="heading">Popular Recipes</h2>
+    </div>
+  </div>
+
+  <div id="status">Discovering delicious recipes...</div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer>
+  <strong>WORLD FOOD.</strong>
+  <p>Discover the world, one recipe at a time.<br>
+  Made for food lovers everywhere.</p>
+</footer>
+
+<script>
+const API='https://www.themealdb.com/api/json/v1/1/';
+let current=[];
+let favorites=JSON.parse(localStorage.getItem('wf-favs')||'[]');
+let saved=JSON.parse(localStorage.getItem('wf-cache')||'{}');
+
+function store(){
+ try{localStorage.setItem('wf-cache',JSON.stringify(saved))}catch(e){}
+}
+function safe(s){
+ return String(s||'').replace(/[&<>"']/g,c=>({
+ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+ }[c]));
+}
+async function request(path,key){
+ try{
+  const response=await fetch(API+path);
+  if(!response.ok)throw Error();
+  const data=await response.json();
+  const result=data.meals||[];
+  saved[key]=result;
+  store();
+  return result;
+ }catch(e){
+  return saved[key]||[];
+ }
+}
+function render(list){
+ current=list;
+ document.getElementById('status').textContent=
+ list.length?'':'No recipes found. Try another search.';
+ document.getElementById('grid').innerHTML=list.map(m=>`
+ <article class="card" onclick="openRecipe('${m.idMeal}')">
+ <button class="heart" aria-label="Toggle favorite"
+ onclick="event.stopPropagation();toggleFavorite('${m.idMeal}')">
+ ${favorites.includes(m.idMeal)?'♥':'♡'}
+ </button>
+ <img src="${safe(m.strMealThumb)}" alt="${safe(m.strMeal)}" loading="lazy">
+ <div class="card-info">
+ <span class="tag">${safe(m.strArea||'World cuisine')}</span>
+ <h3>${safe(m.strMeal)}</h3>
+ <p>DISCOVER RECIPE →</p>
+ </div></article>`).join('');
+}
+async function category(name,button){
+ document.querySelectorAll('.country').forEach(b=>b.classList.remove('active'));
+ if(button)button.classList.add('active');
+ document.getElementById('heading').textContent=
+ name==='All'?'Popular Recipes':name+' Cuisine';
+ document.getElementById('status').textContent='Finding recipes...';
+ document.getElementById('grid').innerHTML='';
+ const list=name==='All'
+ ?await request('search.php?s=','all')
+ :await request('filter.php?a='+encodeURIComponent(name),name);
+ render(list);
+}
+async function searchRecipes(){
+ const q=document.getElementById('search').value.trim();
+ if(!q)return;
+ document.getElementById('heading').textContent='Search Results';
+ document.getElementById('status').textContent='Searching...';
+ render(await request('search.php?s='+encodeURIComponent(q),'search-'+q.toLowerCase()));
+}
+async function openRecipe(id){
+ const box=document.getElementById('detail');
+ box.style.display='block';
+ box.innerHTML='<p>Preparing your recipe...</p>';
+ window.scrollTo({top:0,behavior:'smooth'});
+ let m=saved['meal-'+id]?.[0];
+ if(!m){
+  const result=await request('lookup.php?i='+id,'meal-'+id);
+  m=result[0];
+ }
+ if(!m){
+  box.innerHTML='<p>Recipe unavailable. Please try again online.</p>';
+  return;
+ }
+ let ingredients='';
+ for(let i=1;i<=20;i++){
+  const ingredient=m['strIngredient'+i];
+  const measure=m['strMeasure'+i];
+  if(ingredient&&ingredient.trim()){
+   ingredients+=`<li>${safe(measure)} ${safe(ingredient)}</li>`;
+  }
+ }
+ box.innerHTML=`
+ <button class="back" onclick="closeRecipe()">← BACK TO RECIPES</button>
+ <img src="${safe(m.strMealThumb)}" alt="${safe(m.strMeal)}">
+ <p class="eyebrow">${safe(m.strArea)} · ${safe(m.strCategory)}</p>
+ <h2>${safe(m.strMeal)}</h2>
+ <button class="gold-btn" onclick="toggleFavorite('${id}')">
+ ${favorites.includes(id)?'♥ Saved to Favorites':'♡ Save Recipe'}
+ </button>
+ <div class="tabs"><button class="active">Ingredients</button></div>
+ <ul>${ingredients}</ul>
+ <div class="tabs"><button class="active">Preparation</button></div>
+ <p>${safe(m.strInstructions)}</p>
+ ${m.strYoutube?`<a href="${safe(m.strYoutube)}" target="_blank" rel="noopener">Watch cooking video →</a>`:''}`;
+}
+function closeRecipe(){
+ document.getElementById('detail').style.display='none';
+}
+function toggleFavorite(id){
+ favorites=favorites.includes(id)
+ ?favorites.filter(x=>x!==id):[...favorites,id];
+ localStorage.setItem('wf-favs',JSON.stringify(favorites));
+ if(document.getElementById('heading').textContent==='My Favorites'){
+  favoritesPage();
+ }else{
+  render(current);
+  if(document.getElementById('detail').style.display==='block'){
+   openRecipe(id);
+  }
+ }
+}
+async function favoritesPage(button){
+ document.querySelectorAll('.country').forEach(b=>b.classList.remove('active'));
+ if(button)button.classList.add('active');
+ document.getElementById('heading').textContent='My Favorites';
+ document.getElementById('status').textContent='Loading favorites...';
+ let list=[];
+ for(const id of favorites){
+  let m=saved['meal-'+id]?.[0];
+  if(!m){
+   const result=await request('lookup.php?i='+id,'meal-'+id);
+   m=result[0];
+  }
+  if(m)list.push(m);
+ }
+ render(list);
+}
+document.getElementById('search').addEventListener('keydown',e=>{
+ if(e.key==='Enter')searchRecipes();
+});
+category('All',document.querySelector('.country'));
+</script>
+</body>
+</html>
