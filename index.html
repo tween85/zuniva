@@ -4,192 +4,160 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#14251e">
-<title>World Food Recipes | Discover the World</title>
+<meta name="theme-color" content="#17372c">
+<meta name="description" content="DÜNYAYI YE ile dünya mutfaklarını keşfedin. Her ülke bir lezzet.">
+<title>DÜNYAYI YE | Her ülke bir lezzet</title>
 <style>
-:root {
-  --green:#14251e;
-  --green2:#263e32;
-  --cream:#f8f6ef;
-  --gold:#d8ae70;
-  --muted:#85877d;
-  --white:#fff;
-}
+:root{--ink:#17372c;--ink-soft:#26483b;--cream:#f5f2e9;--paper:#fffefa;--gold:#e0bb76;--clay:#bf6848;--muted:#797f78;--line:#e9e5db;--shadow:0 16px 42px rgba(23,55,44,.1)}
 *{box-sizing:border-box}
-body{
-  margin:0;background:var(--cream);color:var(--green);
-  font-family:Arial,sans-serif;
-}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,sans-serif}
 button,input{font:inherit}
 button{cursor:pointer}
-header{
-  background:var(--green);color:white;
-  padding:22px 20px 30px;
-}
-.topbar{
-  display:flex;justify-content:space-between;
-  align-items:center;max-width:1100px;margin:auto;
-}
-.brand{font-size:21px;font-weight:800;letter-spacing:-.5px}
+img{display:block}
+.site-header{position:relative;overflow:hidden;background:var(--ink);color:white}
+.topbar{height:70px;max-width:1180px;margin:auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:Georgia,serif;font-size:25px;letter-spacing:-1px;font-weight:bold}
 .brand span{color:var(--gold)}
 .top-label{font-size:10px;letter-spacing:3px;color:#c7c9b9}
-.hero{
-  max-width:1100px;margin:32px auto 0;
-  display:grid;grid-template-columns:1fr 1fr;
-  gap:25px;align-items:center;
-}
-.eyebrow{
-  color:var(--gold);letter-spacing:3px;
-  font-size:11px;font-weight:bold;
-}
-.hero h1{
-  font-family:Georgia,serif;font-weight:normal;
-  font-size:clamp(36px,6vw,65px);
-  line-height:1.08;margin:15px 0;
-}
+.hero{max-width:1180px;margin:auto;padding:25px 24px 66px;display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:center}
+.eyebrow{color:var(--gold);letter-spacing:3px;font-size:10px;font-weight:bold}
+.hero h1{font-family:Georgia,serif;font-weight:normal;font-size:clamp(48px,7vw,78px);line-height:.98;letter-spacing:-2px;margin:17px 0}
 .hero h1 em{color:var(--gold)}
-.hero p{color:#d0d7cf;line-height:1.7;font-size:14px}
-.hero-img{
-  height:270px;width:100%;object-fit:cover;
-  border-radius:5px 70px 5px 5px;
-}
-.search-wrap{
-  max-width:1100px;margin:22px auto 0;
-  display:flex;background:white;border-radius:5px;
-  padding:5px;gap:5px;
-}
-.search-wrap input{
-  flex:1;min-width:0;border:0;padding:13px;
-  outline:none;color:#263e32;
-}
-.search-wrap button,.gold-btn{
-  border:0;background:var(--gold);
-  color:var(--green);padding:12px 20px;
-  font-weight:bold;border-radius:4px;
-}
-main{max-width:1100px;margin:auto;padding:28px 18px}
-.section-head{
-  display:flex;justify-content:space-between;
-  align-items:end;gap:10px;margin:25px 0 15px;
-}
-.section-head h2{
-  font-family:Georgia,serif;font-weight:normal;
-  font-size:28px;margin:5px 0;
-}
-.section-head small{color:var(--muted)}
-.countries{
-  display:flex;gap:10px;overflow-x:auto;
-  padding:5px 0 18px;
-}
-.country{
-  background:white;border:1px solid #e8e5dc;
-  padding:12px 16px;border-radius:30px;
-  white-space:nowrap;color:var(--green);
-}
-.country.active{background:var(--green);color:white}
-.grid{
-  display:grid;grid-template-columns:repeat(3,1fr);
-  gap:17px;
-}
-.card{
-  background:white;overflow:hidden;
-  border-radius:7px;position:relative;
-  box-shadow:0 5px 20px #14251e0b;
-  transition:transform .2s;
-}
-.card:active{transform:scale(.98)}
-.card img{
-  display:block;width:100%;height:175px;
-  object-fit:cover;background:#e6e2d7;
-}
-.card-info{padding:13px}
-.card-info h3{
-  font-family:Georgia,serif;font-size:17px;
-  font-weight:normal;margin:0 0 8px;
-}
-.card-info p{font-size:11px;color:var(--muted);margin:0}
-.heart{
-  position:absolute;right:10px;top:10px;
-  width:35px;height:35px;border:0;
-  border-radius:50%;background:white;
-  color:#a64c43;font-size:19px;
-}
-.tag{
-  display:inline-block;font-size:10px;
-  color:#896b43;background:#f5eddf;
-  padding:5px 8px;margin-bottom:8px;
-}
+.hero p{max-width:440px;color:#d0d7cf;line-height:1.8;font-size:14px}
+.hero-img{height:400px;width:100%;object-fit:cover;border-radius:5px 90px 5px 5px;box-shadow:0 22px 48px #071a1280}
+.search-wrap{max-width:1132px;margin:-31px auto 0;position:relative;z-index:2;display:flex;align-items:center;background:var(--paper);border-radius:7px;padding:7px;gap:6px;box-shadow:var(--shadow)}
+.search-icon{width:42px;text-align:center;color:var(--muted);font-size:20px}
+.search-wrap input{flex:1;min-width:0;height:52px;border:0;padding:0 10px;outline:none;color:var(--ink);background:transparent}
+.search-wrap input::placeholder{color:#92988f}
+.search-wrap button,.gold-btn{border:0;background:var(--clay);color:white;padding:0 22px;height:52px;font-weight:bold;border-radius:5px}
+main{max-width:1180px;margin:auto;padding:62px 24px 22px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:10px;margin:32px 0 17px}
+.section-head h2{font-family:Georgia,serif;font-weight:normal;font-size:clamp(28px,4vw,36px);margin:5px 0 0}
+.section-head small{color:var(--clay);font-size:10px;font-weight:bold;letter-spacing:2px}
+.section-note{font-size:11px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{background:var(--paper);overflow:hidden;border-radius:8px;position:relative;box-shadow:0 5px 22px #14251e0b;transition:transform .2s,box-shadow .2s;cursor:pointer}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.card:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.card-media{height:205px;position:relative;background:#e6e2d7;overflow:hidden}
+.card img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover img{transform:scale(1.04)}
+.heart{position:absolute;right:11px;top:11px;width:39px;height:39px;border:0;border-radius:50%;background:#fff;color:#a64c43;font-size:21px;box-shadow:0 3px 12px #0002}
+.heart.saved{background:var(--clay);color:white}
+.card-info{padding:15px 16px 14px}
+.tag{display:inline-block;font-size:9px;color:#896b43;background:#f5eddf;padding:5px 8px;border-radius:3px;margin-bottom:8px;text-transform:uppercase;letter-spacing:.7px}
+.card-info h3{font-family:Georgia,serif;font-size:19px;line-height:1.25;font-weight:normal;margin:0 0 14px}
+.card-meta{display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding-top:11px;color:var(--muted);font-size:10px}
+.card-meta span{white-space:nowrap}
+.card-meta strong{color:var(--ink);font-size:10px}
+.editor-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.editor-grid .card-media{height:230px}
+.countries{display:flex;gap:9px;overflow-x:auto;padding:4px 1px 14px;scrollbar-width:none}
+.countries::-webkit-scrollbar{display:none}
+.country{flex:none;min-height:42px;background:var(--paper);border:1px solid var(--line);padding:0 14px;border-radius:30px;white-space:nowrap;color:var(--ink);font-size:12px}
+.country.active,.country:hover{background:var(--ink);border-color:var(--ink);color:white}
 #status{color:var(--muted);padding:20px 0;text-align:center}
-#detail{
-  display:none;background:white;
-  padding:20px;margin-bottom:25px;
-  border-radius:8px;
-}
-#detail img{width:100%;max-height:360px;object-fit:cover}
-#detail h2{font-family:Georgia,serif;font-weight:normal;font-size:30px}
+#detail{display:none;margin:0 0 35px;background:var(--paper);border-radius:9px;overflow:hidden;box-shadow:var(--shadow);scroll-margin-top:16px}
+.back{background:var(--ink);color:white;padding:11px 16px;border:0;margin:15px 18px}
+.detail-hero{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+#detail img.detail-image{width:100%;height:360px;object-fit:cover}
+.detail-summary{padding:34px;display:flex;flex-direction:column;justify-content:center}
+#detail h2{font-family:Georgia,serif;font-weight:normal;font-size:clamp(30px,5vw,46px);line-height:1.05;margin:12px 0}
 #detail p{line-height:1.8;color:#555}
-#detail li{padding:7px 0;border-bottom:1px solid #eee}
-.back{
-  background:var(--green);color:white;
-  padding:11px 16px;border:0;margin-bottom:15px;
-}
-.tabs{
-  display:flex;gap:20px;border-bottom:1px solid #eee;
-  margin:15px 0;
-}
-.tabs button{
-  background:none;border:0;padding:12px 0;
-  color:var(--muted);
-}
-.tabs button.active{
-  color:var(--green);border-bottom:2px solid var(--gold);
-}
-footer{
-  background:var(--green);color:white;
-  padding:35px 20px;text-align:center;
-  margin-top:40px;
-}
+.detail-meta{font-size:12px;color:var(--muted)}
+.detail-actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.gold-btn{height:auto;min-height:44px;background:var(--gold);color:var(--ink)}
+.video-link{color:var(--ink);font-size:12px;font-weight:bold}
+.detail-content{display:grid;grid-template-columns:.75fr 1.25fr;gap:44px;padding:28px 34px 38px}
+.detail-content h3{font-family:Georgia,serif;font-size:24px;font-weight:normal;margin:0 0 12px}
+#detail ul{list-style:none;padding:0;margin:0}
+#detail li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;color:#555}
+#detail li strong{font-weight:normal;color:var(--muted);text-align:right}
+.instructions{white-space:pre-line}
+footer{background:var(--ink);color:white;padding:35px 20px;text-align:center;margin-top:40px}
 footer strong{font-family:Georgia,serif;font-size:22px}
+footer strong span{color:var(--gold)}
 footer p{color:#b9c5ba;font-size:12px;line-height:1.7}
-@media(max-width:650px){
-  .hero{grid-template-columns:1fr;gap:15px;margin-top:25px}
-  .hero-img{height:190px;border-radius:5px 45px 5px 5px}
-  .hero h1{font-size:42px}
-  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
-  .card img{height:135px}
-  .card-info h3{font-size:15px}
-  main{padding:20px 13px}
+@media(max-width:760px){
+  .topbar{height:62px;padding:0 17px}
+  .top-label{font-size:9px;letter-spacing:2px}
+  .hero{grid-template-columns:1fr;padding:22px 17px 45px;gap:22px}
+  .hero-copy{text-align:center}
+  .hero-copy p{margin:0 auto}
+  .hero h1{font-size:52px;margin:12px 0}
+  .hero-img{height:280px;border-radius:5px 58px 5px 5px}
+  .search-wrap{margin:-22px 13px 0}
+  main{padding:48px 14px 18px}
+  .editor-grid,.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .card-media,.editor-grid .card-media{height:170px}
+  .card-info{padding:12px}
+  .card-info h3{font-size:16px}
+  .detail-hero{grid-template-columns:1fr}
+  #detail img.detail-image{height:260px}
+  .detail-summary{padding:23px}
+  .detail-content{grid-template-columns:1fr;gap:28px;padding:8px 23px 28px}
 }
-@media(min-width:900px){.card img{height:220px}}
+@media(max-width:420px){
+  .brand{font-size:21px}
+  .top-label{font-size:8px;letter-spacing:1px}
+  .hero h1{font-size:45px}
+  .hero-img{height:225px}
+  .search-wrap{padding:5px}
+  .search-icon{display:none}
+  .search-wrap input{height:46px;padding:0 9px;font-size:13px}
+  .search-wrap button{height:46px;padding:0 13px;font-size:11px}
+  main{padding-left:12px;padding-right:12px}
+  .editor-grid,.grid{gap:9px}
+  .card-media,.editor-grid .card-media{height:138px}
+  .card-info{padding:10px}
+  .card-info h3{font-size:15px}
+  .card-meta{font-size:9px}
+  .card-meta span{white-space:normal}
+  .section-head h2{font-size:28px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
 
-<header>
+<header class="site-header">
   <div class="topbar">
-    <div class="brand">WORLD <span>FOOD.</span></div>
-    <div class="top-label">A WORLD OF FLAVORS</div>
+    <div class="brand">DÜNYAYI <span>YE.</span></div>
+    <div class="top-label">HER ÜLKE BİR LEZZET.</div>
   </div>
 
   <div class="hero">
-    <div>
+    <div class="hero-copy">
       <div class="eyebrow">DISCOVER • COOK • ENJOY</div>
       <h1>Taste the <em>World.</em></h1>
       <p>Explore authentic recipes, discover new cultures and bring the world's finest flavors into your kitchen.</p>
     </div>
     <img class="hero-img"
-      src="https://images.unsplash.com/photo-1547592180-85f173990554?w=1000"
-      alt="Beautiful international food">
+      src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1400&q=85"
+      alt="Colorful fresh international meal">
   </div>
 
   <div class="search-wrap">
-    <input id="search" placeholder="Search dishes, ingredients...">
+    <span class="search-icon" aria-hidden="true">⌕</span>
+    <input id="search" type="search" aria-label="Search recipes" placeholder="Search dishes, ingredients...">
     <button onclick="searchRecipes()">SEARCH</button>
   </div>
 </header>
 
 <main>
   <section id="detail"></section>
+
+  <section aria-labelledby="editors-heading">
+    <div class="section-head">
+      <div>
+        <small>CURATED FOR YOUR TABLE</small>
+        <h2 id="editors-heading">Editor's Choice</h2>
+      </div>
+      <span class="section-note">A little inspiration from everywhere</span>
+    </div>
+    <div class="grid editor-grid" id="editor-grid"></div>
+  </section>
 
   <div class="section-head">
     <div>
@@ -214,9 +182,10 @@ footer p{color:#b9c5ba;font-size:12px;line-height:1.7}
 
   <div class="section-head">
     <div>
-      <small>HANDPICKED FOR FOOD LOVERS</small>
-      <h2 id="heading">Popular Recipes</h2>
+      <small>RECIPES WORTH SHARING</small>
+      <h2 id="heading">Popular Around the World</h2>
     </div>
+    <span class="section-note">Time and difficulty are estimates</span>
   </div>
 
   <div id="status">Discovering delicious recipes...</div>
@@ -224,7 +193,7 @@ footer p{color:#b9c5ba;font-size:12px;line-height:1.7}
 </main>
 
 <footer>
-  <strong>WORLD FOOD.</strong>
+  <strong>DÜNYAYI <span>YE.</span></strong>
   <p>Discover the world, one recipe at a time.<br>
   Made for food lovers everywhere.</p>
 </footer>
@@ -243,6 +212,24 @@ function safe(s){
  '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
  }[c]));
 }
+function estimateRecipe(meal){
+ let ingredientCount=0;
+ for(let i=1;i<=20;i++){
+  if(meal['strIngredient'+i]?.trim())ingredientCount++;
+ }
+ const instructions=String(meal.strInstructions||'');
+ const hasDetails=ingredientCount>0;
+ const minutes=hasDetails
+  ?Math.min(90,Math.max(20,Math.round((15+ingredientCount*2.5+instructions.length/100)/5)*5))
+  :30;
+ const steps=(instructions.match(/[.!?](?:\s|$)/g)||[]).length;
+ const difficulty=hasDetails&&(ingredientCount>=12||steps>=12||instructions.length>1800)
+  ?'Advanced'
+  :hasDetails&&(ingredientCount>=7||steps>=7||instructions.length>900)
+   ?'Medium'
+   :'Easy';
+ return {minutes,difficulty};
+}
 async function request(path,key){
  try{
   const response=await fetch(API+path);
@@ -256,28 +243,55 @@ async function request(path,key){
   return saved[key]||[];
  }
 }
+function renderCards(list){
+ return list.map(m=>{
+  const id=safe(m.idMeal);
+  const name=safe(m.strMeal);
+  const image=safe(m.strMealThumb);
+  const estimate=estimateRecipe(m);
+  const isFavorite=favorites.includes(m.idMeal);
+  return `
+ <article class="card" role="button" tabindex="0"
+  onclick="openRecipe('${id}')"
+  onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();openRecipe('${id}')}">
+ <div class="card-media">
+  <img src="${image}" alt="${name}" loading="lazy">
+  <button class="heart${isFavorite?' saved':''}" aria-label="${isFavorite?'Remove from':'Add to'} favorites"
+   aria-pressed="${isFavorite}"
+   onclick="event.stopPropagation();toggleFavorite('${id}')">
+   ${isFavorite?'♥':'♡'}
+  </button>
+ </div>
+ <div class="card-info">
+  <span class="tag">${safe(m.strArea||'World cuisine')}</span>
+  <h3>${name}</h3>
+  <div class="card-meta">
+   <span>◷ <strong>~${estimate.minutes} min</strong></span>
+   <span>Difficulty: <strong>${estimate.difficulty}</strong></span>
+  </div>
+ </div></article>`;
+ }).join('');
+}
+function renderEditorChoice(list){
+ const picks=list.length>2
+  ?[list[0],list[Math.floor((list.length-1)/2)],list[list.length-1]]
+  :list;
+ document.getElementById('editor-grid').innerHTML=renderCards(picks);
+}
 function render(list){
  current=list;
  document.getElementById('status').textContent=
  list.length?'':'No recipes found. Try another search.';
- document.getElementById('grid').innerHTML=list.map(m=>`
- <article class="card" onclick="openRecipe('${m.idMeal}')">
- <button class="heart" aria-label="Toggle favorite"
- onclick="event.stopPropagation();toggleFavorite('${m.idMeal}')">
- ${favorites.includes(m.idMeal)?'♥':'♡'}
- </button>
- <img src="${safe(m.strMealThumb)}" alt="${safe(m.strMeal)}" loading="lazy">
- <div class="card-info">
- <span class="tag">${safe(m.strArea||'World cuisine')}</span>
- <h3>${safe(m.strMeal)}</h3>
- <p>DISCOVER RECIPE →</p>
- </div></article>`).join('');
+ document.getElementById('grid').innerHTML=renderCards(list);
+ if(document.getElementById('heading').textContent==='Popular Around the World'){
+  renderEditorChoice(list);
+ }
 }
 async function category(name,button){
  document.querySelectorAll('.country').forEach(b=>b.classList.remove('active'));
  if(button)button.classList.add('active');
  document.getElementById('heading').textContent=
- name==='All'?'Popular Recipes':name+' Cuisine';
+ name==='All'?'Popular Around the World':name+' Cuisine';
  document.getElementById('status').textContent='Finding recipes...';
  document.getElementById('grid').innerHTML='';
  const list=name==='All'
@@ -296,7 +310,7 @@ async function openRecipe(id){
  const box=document.getElementById('detail');
  box.style.display='block';
  box.innerHTML='<p>Preparing your recipe...</p>';
- window.scrollTo({top:0,behavior:'smooth'});
+ box.scrollIntoView({behavior:'smooth',block:'start'});
  let m=saved['meal-'+id]?.[0];
  if(!m){
   const result=await request('lookup.php?i='+id,'meal-'+id);
@@ -311,22 +325,30 @@ async function openRecipe(id){
   const ingredient=m['strIngredient'+i];
   const measure=m['strMeasure'+i];
   if(ingredient&&ingredient.trim()){
-   ingredients+=`<li>${safe(measure)} ${safe(ingredient)}</li>`;
+   ingredients+=`<li><span>${safe(ingredient)}</span><strong>${safe(measure)}</strong></li>`;
   }
  }
+ const estimate=estimateRecipe(m);
  box.innerHTML=`
  <button class="back" onclick="closeRecipe()">← BACK TO RECIPES</button>
- <img src="${safe(m.strMealThumb)}" alt="${safe(m.strMeal)}">
- <p class="eyebrow">${safe(m.strArea)} · ${safe(m.strCategory)}</p>
- <h2>${safe(m.strMeal)}</h2>
- <button class="gold-btn" onclick="toggleFavorite('${id}')">
- ${favorites.includes(id)?'♥ Saved to Favorites':'♡ Save Recipe'}
- </button>
- <div class="tabs"><button class="active">Ingredients</button></div>
- <ul>${ingredients}</ul>
- <div class="tabs"><button class="active">Preparation</button></div>
- <p>${safe(m.strInstructions)}</p>
- ${m.strYoutube?`<a href="${safe(m.strYoutube)}" target="_blank" rel="noopener">Watch cooking video →</a>`:''}`;
+ <div class="detail-hero">
+  <img class="detail-image" src="${safe(m.strMealThumb)}" alt="${safe(m.strMeal)}">
+  <div class="detail-summary">
+   <span class="eyebrow">${safe(m.strArea)} · ${safe(m.strCategory)}</span>
+   <h2>${safe(m.strMeal)}</h2>
+   <p class="detail-meta">~${estimate.minutes} min · ${estimate.difficulty} difficulty · estimates</p>
+   <div class="detail-actions">
+    <button class="gold-btn" onclick="toggleFavorite('${safe(id)}')">
+     ${favorites.includes(id)?'♥ Saved to Favorites':'♡ Save Recipe'}
+    </button>
+    ${m.strYoutube?`<a class="video-link" href="${safe(m.strYoutube)}" target="_blank" rel="noopener">Watch cooking video →</a>`:''}
+   </div>
+  </div>
+ </div>
+ <div class="detail-content">
+  <section><h3>Ingredients</h3><ul>${ingredients||'<li>Ingredients are not available.</li>'}</ul></section>
+  <section><h3>Preparation</h3><p class="instructions">${safe(m.strInstructions||'Preparation instructions are not available.')}</p></section>
+ </div>`;
 }
 function closeRecipe(){
  document.getElementById('detail').style.display='none';
