@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,55 +8,85 @@
 <meta name="description" content="DÜNYAYI YE ile dünya mutfaklarını keşfedin. Her ülke bir lezzet.">
 <title>DÜNYAYI YE | Her ülke bir lezzet</title>
 <style>
-:root{--ink:#17372c;--ink-soft:#26483b;--cream:#f5f2e9;--paper:#fffefa;--gold:#e0bb76;--clay:#bf6848;--muted:#797f78;--line:#e9e5db;--shadow:0 16px 42px rgba(23,55,44,.1)}
+:root{--ink:#17372c;--ink-soft:#26483b;--cream:#f5f2e9;--paper:#fffefa;--gold:#dfc184;--gold-light:#efe2c3;--clay:#a9573e;--muted:#797f78;--line:#e5dfd1;--shadow:0 18px 48px rgba(23,55,44,.11)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,sans-serif}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,"Helvetica Neue",sans-serif}
 button,input{font:inherit}
 button{cursor:pointer}
 img{display:block}
 .site-header{position:relative;overflow:hidden;background:var(--ink);color:white}
-.topbar{height:70px;max-width:1180px;margin:auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
-.brand{font-family:Georgia,serif;font-size:25px;letter-spacing:-1px;font-weight:bold}
+.topbar{min-height:88px;max-width:1280px;margin:auto;padding:0 36px;display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:34px;border-bottom:1px solid rgba(255,255,255,.12)}
+.brand-lockup{display:flex;align-items:center;gap:12px;color:white;text-decoration:none;width:max-content}
+.brand-mark{width:43px;height:43px;color:var(--gold)}
+.brand-copy{display:grid;gap:5px}
+.brand{font-family:Georgia,serif;font-size:23px;letter-spacing:1.4px;font-weight:600;line-height:1}
 .brand span{color:var(--gold)}
-.top-label{font-size:10px;letter-spacing:3px;color:#c7c9b9}
-.hero{max-width:1180px;margin:auto;padding:25px 24px 66px;display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:center}
-.eyebrow{color:var(--gold);letter-spacing:3px;font-size:10px;font-weight:bold}
-.hero h1{font-family:Georgia,serif;font-weight:normal;font-size:clamp(48px,7vw,78px);line-height:.98;letter-spacing:-2px;margin:17px 0}
+.brand-subtitle{color:#bfc9bf;font-size:8px;letter-spacing:2.6px}
+.site-nav{display:flex;align-items:center;gap:28px}
+.site-nav a,.nav-favorites{color:#e0e5df;text-decoration:none;font-size:12px;letter-spacing:.3px;transition:color .2s}
+.site-nav a:hover,.nav-favorites:hover{color:var(--gold)}
+.nav-favorites{background:none;border:0;padding:10px 0;display:flex;align-items:center;gap:7px}
+.nav-favorites:first-letter{color:var(--gold)}
+.top-label{font-size:9px;letter-spacing:2.4px;color:#c7c9b9;border-left:1px solid rgba(255,255,255,.2);padding-left:24px;white-space:nowrap}
+.hero{max-width:1280px;margin:auto;padding:64px 36px 78px;display:grid;grid-template-columns:.84fr 1.16fr;gap:66px;align-items:center}
+.eyebrow{color:var(--gold);letter-spacing:2.6px;font-size:9px;font-weight:bold}
+.eyebrow i{font-style:normal;color:#aab8ad;padding:0 4px}
+.hero h1{font-family:Georgia,"Times New Roman",serif;font-weight:normal;font-size:clamp(50px,6.4vw,82px);line-height:.99;letter-spacing:-2.3px;margin:22px 0}
 .hero h1 em{color:var(--gold)}
-.hero p{max-width:440px;color:#d0d7cf;line-height:1.8;font-size:14px}
-.hero-img{height:400px;width:100%;object-fit:cover;border-radius:5px 90px 5px 5px;box-shadow:0 22px 48px #071a1280}
-.search-wrap{max-width:1132px;margin:-31px auto 0;position:relative;z-index:2;display:flex;align-items:center;background:var(--paper);border-radius:7px;padding:7px;gap:6px;box-shadow:var(--shadow)}
+.hero p{max-width:430px;color:#d0d7cf;line-height:1.85;font-size:15px}
+.hero-actions{display:flex;align-items:center;gap:22px;margin-top:30px}
+.hero-primary{min-height:48px;padding:0 18px;background:var(--gold);color:var(--ink);display:inline-flex;align-items:center;gap:25px;text-decoration:none;font-size:11px;font-weight:bold;letter-spacing:.4px}
+.hero-primary span{font-size:17px}
+.hero-secondary{color:#e4e9e3;text-decoration:none;font-size:11px;border-bottom:1px solid rgba(255,255,255,.4);padding:9px 0}
+.hero-visual{position:relative;min-width:0;min-height:460px;background:radial-gradient(ellipse at 68% 32%,#82916d 0,#45684f 30%,#294b3b 66%,#1b3d31 100%)}
+.hero-img{height:460px;width:100%;object-fit:cover;border-radius:3px 110px 3px 3px;box-shadow:0 25px 58px #071a1280}
+.hero-image-caption{position:absolute;left:24px;bottom:22px;display:grid;gap:6px;color:white;text-shadow:0 1px 5px #0008}
+.hero-image-caption span{color:var(--gold-light);font-size:8px;letter-spacing:2px;font-weight:bold}
+.hero-image-caption strong{font-family:Georgia,serif;font-size:17px;font-weight:normal}
+.hero-seal{position:absolute;right:-20px;bottom:-24px;width:94px;height:94px;border:1px solid var(--gold);border-radius:50%;display:grid;place-content:center;text-align:center;color:var(--gold-light);font-family:Georgia,serif;font-size:10px;line-height:1.5;letter-spacing:1px;background:var(--ink)}
+.search-wrap{max-width:1050px;margin:-29px auto 0;position:relative;z-index:2;display:flex;align-items:center;background:var(--paper);border:1px solid rgba(223,193,132,.35);border-radius:4px;padding:8px;gap:8px;box-shadow:var(--shadow)}
 .search-icon{width:42px;text-align:center;color:var(--muted);font-size:20px}
 .search-wrap input{flex:1;min-width:0;height:52px;border:0;padding:0 10px;outline:none;color:var(--ink);background:transparent}
 .search-wrap input::placeholder{color:#92988f}
-.search-wrap button,.gold-btn{border:0;background:var(--clay);color:white;padding:0 22px;height:52px;font-weight:bold;border-radius:5px}
-main{max-width:1180px;margin:auto;padding:62px 24px 22px}
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:10px;margin:32px 0 17px}
-.section-head h2{font-family:Georgia,serif;font-weight:normal;font-size:clamp(28px,4vw,36px);margin:5px 0 0}
-.section-head small{color:var(--clay);font-size:10px;font-weight:bold;letter-spacing:2px}
-.section-note{font-size:11px;color:var(--muted)}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.card{background:var(--paper);overflow:hidden;border-radius:8px;position:relative;box-shadow:0 5px 22px #14251e0b;transition:transform .2s,box-shadow .2s;cursor:pointer}
-.card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.search-wrap button,.gold-btn{border:0;background:var(--clay);color:white;padding:0 25px;height:52px;font-weight:bold;border-radius:3px;font-size:11px;letter-spacing:1px}
+main{max-width:1280px;margin:auto;padding:70px 36px 42px}
+.editor-section,.cuisine-section,.popular-section{margin:0 0 74px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin:0 0 22px;padding-bottom:15px;border-bottom:1px solid var(--line)}
+.section-head h2{font-family:Georgia,"Times New Roman",serif;font-weight:normal;font-size:clamp(30px,4vw,42px);letter-spacing:-.7px;margin:7px 0 0}
+.section-head small{color:var(--clay);font-size:9px;font-weight:bold;letter-spacing:2.3px}
+.section-note{font-size:11px;color:var(--muted);max-width:240px;text-align:right;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{background:var(--paper);overflow:hidden;border:1px solid rgba(23,55,44,.07);border-radius:4px;position:relative;box-shadow:0 8px 26px rgba(23,55,44,.05);transition:box-shadow .2s;cursor:pointer}
+.card:hover{box-shadow:var(--shadow)}
 .card:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
-.card-media{height:205px;position:relative;background:#e6e2d7;overflow:hidden}
-.card img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s}
-.card:hover img{transform:scale(1.04)}
+.card-media{height:230px;position:relative;background:linear-gradient(135deg,#dfd7c6,#879789 52%,#355746);overflow:hidden}
+.card img{display:block;width:100%;height:100%;object-fit:cover}
 .heart{position:absolute;right:11px;top:11px;width:39px;height:39px;border:0;border-radius:50%;background:#fff;color:#a64c43;font-size:21px;box-shadow:0 3px 12px #0002}
 .heart.saved{background:var(--clay);color:white}
-.card-info{padding:15px 16px 14px}
-.tag{display:inline-block;font-size:9px;color:#896b43;background:#f5eddf;padding:5px 8px;border-radius:3px;margin-bottom:8px;text-transform:uppercase;letter-spacing:.7px}
-.card-info h3{font-family:Georgia,serif;font-size:19px;line-height:1.25;font-weight:normal;margin:0 0 14px}
-.card-meta{display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding-top:11px;color:var(--muted);font-size:10px}
+.card-info{padding:18px 19px 16px}
+.tag{display:inline-block;font-size:9px;color:#896b43;background:#f5eddf;padding:6px 9px;border-radius:2px;margin-bottom:9px;text-transform:uppercase;letter-spacing:1px}
+.card-info h3{font-family:Georgia,"Times New Roman",serif;font-size:21px;line-height:1.2;font-weight:normal;letter-spacing:-.2px;margin:0 0 16px}
+.card-meta{display:flex;justify-content:space-between;gap:8px;border-top:1px solid var(--line);padding-top:13px;color:var(--muted);font-size:10px}
 .card-meta span{white-space:nowrap}
 .card-meta strong{color:var(--ink);font-size:10px}
-.editor-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
-.editor-grid .card-media{height:230px}
-.countries{display:flex;gap:9px;overflow-x:auto;padding:4px 1px 14px;scrollbar-width:none}
+.translation-note{grid-column:1/-1;font-size:11px;color:var(--muted);margin:8px 0 0!important}
+#status.error{color:#9e3f31}
+.editor-grid{grid-template-columns:1.35fr 1fr 1fr}
+.editor-grid .card-media{height:220px}
+.editor-grid .card:first-child .card-media{height:278px}
+.editor-grid .card:first-child .card-info h3{font-size:27px}
+.countries{display:flex;gap:12px;overflow-x:auto;padding:4px 1px 16px;scrollbar-width:none;scroll-snap-type:x proximity}
 .countries::-webkit-scrollbar{display:none}
-.country{flex:none;min-height:42px;background:var(--paper);border:1px solid var(--line);padding:0 14px;border-radius:30px;white-space:nowrap;color:var(--ink);font-size:12px}
-.country.active,.country:hover{background:var(--ink);border-color:var(--ink);color:white}
+.country{position:relative;isolation:isolate;flex:0 0 142px;height:158px;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;padding:16px;border:1px solid rgba(255,255,255,.25);border-radius:3px;scroll-snap-align:start;white-space:normal;color:white;text-align:left;background:#244538}
+.country::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(180deg,rgba(8,24,18,.2),rgba(8,24,18,.78)),var(--cuisine-photo);background-position:center;background-size:cover;transition:transform .35s}
+.country:hover::before{transform:scale(1.05)}
+.country.active{outline:2px solid var(--gold);outline-offset:2px}
+.country:focus-visible{outline:3px solid var(--clay);outline-offset:3px}
+.country .flag{font-size:22px;line-height:1}
+.country-label{font-family:Georgia,serif;font-size:16px;font-weight:normal;letter-spacing:.2px}
+.favorite-filter{background:#244538}
+.favorite-filter::before{background-image:linear-gradient(145deg,#244538,#14281f)}
 #status{color:var(--muted);padding:20px 0;text-align:center}
 #detail{display:none;margin:0 0 35px;background:var(--paper);border-radius:9px;overflow:hidden;box-shadow:var(--shadow);scroll-margin-top:16px}
 .back{background:var(--ink);color:white;padding:11px 16px;border:0;margin:15px 18px}
@@ -69,148 +99,371 @@ main{max-width:1180px;margin:auto;padding:62px 24px 22px}
 .detail-actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
 .gold-btn{height:auto;min-height:44px;background:var(--gold);color:var(--ink)}
 .video-link{color:var(--ink);font-size:12px;font-weight:bold}
-.detail-content{display:grid;grid-template-columns:.75fr 1.25fr;gap:44px;padding:28px 34px 38px}
-.detail-content h3{font-family:Georgia,serif;font-size:24px;font-weight:normal;margin:0 0 12px}
+.detail-content{display:grid;grid-template-columns:.75fr 1.25fr;gap:54px;padding:34px 42px 44px}
+.detail-content h3{font-family:Georgia,serif;font-size:27px;font-weight:normal;margin:0 0 16px}
 #detail ul{list-style:none;padding:0;margin:0}
 #detail li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;color:#555}
 #detail li strong{font-weight:normal;color:var(--muted);text-align:right}
 .instructions{white-space:pre-line}
-footer{background:var(--ink);color:white;padding:35px 20px;text-align:center;margin-top:40px}
-footer strong{font-family:Georgia,serif;font-size:22px}
+footer{background:var(--ink);color:white;padding:52px 20px;text-align:center;margin-top:40px}
+footer strong{font-family:Georgia,serif;font-size:24px;letter-spacing:1px}
 footer strong span{color:var(--gold)}
 footer p{color:#b9c5ba;font-size:12px;line-height:1.7}
-@media(max-width:760px){
-  .topbar{height:62px;padding:0 17px}
-  .top-label{font-size:9px;letter-spacing:2px}
-  .hero{grid-template-columns:1fr;padding:22px 17px 45px;gap:22px}
-  .hero-copy{text-align:center}
-  .hero-copy p{margin:0 auto}
-  .hero h1{font-size:52px;margin:12px 0}
-  .hero-img{height:280px;border-radius:5px 58px 5px 5px}
-  .search-wrap{margin:-22px 13px 0}
-  main{padding:48px 14px 18px}
-  .editor-grid,.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-  .card-media,.editor-grid .card-media{height:170px}
-  .card-info{padding:12px}
-  .card-info h3{font-size:16px}
-  .detail-hero{grid-template-columns:1fr}
-  #detail img.detail-image{height:260px}
-  .detail-summary{padding:23px}
-  .detail-content{grid-template-columns:1fr;gap:28px;padding:8px 23px 28px}
+@media(max-width:900px){
+  .topbar{grid-template-columns:1fr auto;gap:20px;padding:0 24px}
+  .top-label{display:none}
+  .hero{grid-template-columns:.9fr 1.1fr;gap:30px;padding:48px 24px 64px}
+  .hero h1{font-size:clamp(46px,7vw,66px)}
+  .hero-img{height:380px}
+  .hero-visual{min-height:380px}
+  main{padding:58px 24px 30px}
+  .editor-grid{grid-template-columns:1.2fr 1fr 1fr;gap:14px}
+  .editor-grid .card-media,.editor-grid .card:first-child .card-media{height:205px}
+  .card-media{height:200px}
+  .card-info{padding:15px}
+  .card-info h3{font-size:18px}
+  .detail-hero{grid-template-columns:1fr 1fr}
+  #detail img.detail-image{height:320px}
+  .detail-content{gap:34px;padding:30px}
 }
 @media(max-width:420px){
-  .brand{font-size:21px}
-  .top-label{font-size:8px;letter-spacing:1px}
-  .hero h1{font-size:45px}
-  .hero-img{height:225px}
-  .search-wrap{padding:5px}
+  .topbar{grid-template-columns:1fr;gap:12px;padding:13px 16px 10px}
+  .brand-lockup{gap:9px}
+  .brand-mark{width:35px;height:35px}
+  .brand{font-size:20px}
+  .brand-subtitle{font-size:7px}
+  .site-nav{justify-content:space-between;gap:14px;border-top:1px solid rgba(255,255,255,.12);padding-top:9px}
+  .site-nav a,.nav-favorites{font-size:11px}
+  .hero{grid-template-columns:1fr;padding:28px 16px 42px;gap:24px}
+  .hero-copy{text-align:left}
+  .hero h1{font-size:48px;letter-spacing:-1.6px;margin:15px 0}
+  .hero p{font-size:13px}
+  .hero-actions{gap:15px;margin-top:22px}
+  .hero-primary{padding:0 13px;gap:12px;min-height:44px}
+  .hero-secondary{font-size:10px}
+  .hero-img{height:265px;border-radius:3px 60px 3px 3px}
+  .hero-visual{min-height:265px}
+  .hero-image-caption{left:15px;bottom:15px}
+  .hero-image-caption strong{font-size:14px}
+  .hero-seal{right:-7px;bottom:-18px;width:72px;height:72px;font-size:8px}
+  .search-wrap{margin:-18px 12px 0;padding:5px}
   .search-icon{display:none}
-  .search-wrap input{height:46px;padding:0 9px;font-size:13px}
-  .search-wrap button{height:46px;padding:0 13px;font-size:11px}
-  main{padding-left:12px;padding-right:12px}
-  .editor-grid,.grid{gap:9px}
-  .card-media,.editor-grid .card-media{height:138px}
-  .card-info{padding:10px}
-  .card-info h3{font-size:15px}
-  .card-meta{font-size:9px}
+  .search-wrap input{height:46px;padding:0 8px;font-size:12px}
+  .search-wrap button{height:46px;padding:0 14px;font-size:10px}
+  main{padding:44px 15px 20px}
+  .editor-section,.cuisine-section,.popular-section{margin-bottom:52px}
+  .section-head{align-items:flex-start;margin-bottom:17px;padding-bottom:12px}
+  .section-head h2{font-size:29px;line-height:1.08}
+  .section-note{max-width:115px;font-size:9px}
+  .countries{margin-right:-15px;padding-right:15px}
+  .country{flex-basis:128px;height:142px;padding:13px}
+  .editor-grid{grid-template-columns:1fr 1fr;gap:10px}
+  .editor-grid .card-media,.editor-grid .card:first-child .card-media{height:148px}
+  .editor-grid .card:first-child .card-info h3{font-size:17px}
+  .grid{grid-template-columns:1fr 1fr;gap:10px}
+  .card-media{height:148px}
+  .card-info{padding:11px}
+  .card-info h3{font-size:16px;margin-bottom:12px}
+  .card-meta{font-size:9px;gap:4px}
   .card-meta span{white-space:normal}
-  .section-head h2{font-size:28px}
+  .card-meta strong{font-size:9px}
+  #detail img.detail-image{height:235px}
+  .detail-summary{padding:23px 18px}
+  .detail-content{grid-template-columns:1fr;gap:27px;padding:8px 19px 25px}
+  .detail-content h3{font-size:24px}
+  .back{margin:13px 14px}
+  footer{padding:40px 18px}
+}
+@media(min-width:421px) and (max-width:760px){
+  .topbar{grid-template-columns:1fr;gap:12px;padding:14px 22px 10px}
+  .site-nav{justify-content:flex-end;border-top:1px solid rgba(255,255,255,.12);padding-top:10px}
+  .hero{grid-template-columns:1fr;padding:34px 24px 52px}
+  .hero-copy{max-width:620px}
+  .hero-img{height:340px}
+  .hero-visual{min-height:340px}
+  main{padding:52px 22px 28px}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .editor-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .detail-hero{grid-template-columns:1fr}
+  #detail img.detail-image{height:290px}
+  .detail-content{grid-template-columns:1fr;gap:30px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
 
-<header class="site-header">
+<header class="site-header" id="home">
   <div class="topbar">
-    <div class="brand">DÜNYAYI <span>YE.</span></div>
+    <a class="brand-lockup" href="#home" aria-label="DÜNYAYI YE ana sayfa">
+      <svg class="brand-mark" viewBox="0 0 42 42" aria-hidden="true">
+        <circle cx="21" cy="21" r="18" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <path d="M10 23c5-1 7-7 11-7s6 9 11 9M12 28c4-2 7-2 10 0s6 2 9 0M21 7v5m0 18v5" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.2"/>
+        <circle cx="21" cy="21" r="2" fill="currentColor"/>
+      </svg>
+      <span class="brand-copy">
+        <span class="brand">DÜNYAYI <span>YE.</span></span>
+        <span class="brand-subtitle">DÜNYA MUTFAĞI</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Ana menü">
+      <a href="#cuisines">Mutfaklar</a>
+      <a href="#popular">Tarifler</a>
+      <button type="button" class="nav-favorites" onclick="showFavorites()">♡ <span>Favorilerim</span></button>
+    </nav>
     <div class="top-label">HER ÜLKE BİR LEZZET.</div>
   </div>
 
   <div class="hero">
     <div class="hero-copy">
-      <div class="eyebrow">DISCOVER • COOK • ENJOY</div>
-      <h1>Taste the <em>World.</em></h1>
-      <p>Explore authentic recipes, discover new cultures and bring the world's finest flavors into your kitchen.</p>
+      <div class="eyebrow">KEŞFET <i>·</i> PİŞİR <i>·</i> TADINI ÇIKAR</div>
+      <h1>Dünyanın lezzetlerini <em>keşfet.</em></h1>
+      <p>Her tarif yeni bir yolculuk. Dünyanın dört bir yanından sofrana taşınan hikâyeler, tatlar ve ilham.</p>
+      <div class="hero-actions">
+        <a class="hero-primary" href="#cuisines">Mutfakları keşfet <span aria-hidden="true">↗</span></a>
+        <a class="hero-secondary" href="#popular">Tariflere göz at</a>
+      </div>
     </div>
-    <img class="hero-img"
-      src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1400&q=85"
-      alt="Colorful fresh international meal">
+    <div class="hero-visual">
+      <img class="hero-img" onerror="this.style.display='none'"
+        src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1400&q=85"
+        alt="Renkli ve taze dünya mutfağı tabağı">
+      <div class="hero-image-caption">
+        <span>SOFRADAN BİR KARE</span>
+        <strong>Paylaşılan lezzetler, unutulmaz anlar.</strong>
+      </div>
+      <span class="hero-seal" aria-hidden="true">DÜNYA<br>SOFRASI</span>
+    </div>
   </div>
 
-  <div class="search-wrap">
+  <form class="search-wrap" id="search-form">
     <span class="search-icon" aria-hidden="true">⌕</span>
-    <input id="search" type="search" aria-label="Search recipes" placeholder="Search dishes, ingredients...">
-    <button onclick="searchRecipes()">SEARCH</button>
-  </div>
+    <input id="search" type="search" aria-label="Tarif ara" placeholder="Yemek, tarif veya malzeme ara…">
+    <button type="submit">ARA</button>
+  </form>
 </header>
 
 <main>
   <section id="detail"></section>
 
-  <section aria-labelledby="editors-heading">
+  <section class="editor-section" id="editors-choice" aria-labelledby="editors-heading">
     <div class="section-head">
       <div>
-        <small>CURATED FOR YOUR TABLE</small>
-        <h2 id="editors-heading">Editor's Choice</h2>
+        <small>SENİN İÇİN SEÇİLDİ</small>
+        <h2 id="editors-heading">Editörün Seçimi</h2>
       </div>
-      <span class="section-note">A little inspiration from everywhere</span>
+      <span class="section-note">Dünyanın dört bir yanından sofrana ilham</span>
     </div>
     <div class="grid editor-grid" id="editor-grid"></div>
   </section>
 
-  <div class="section-head">
-    <div>
-      <small>YOUR CULINARY JOURNEY</small>
-      <h2>Explore Cuisines</h2>
+  <section class="cuisine-section" id="cuisines" aria-labelledby="cuisines-heading">
+    <div class="section-head">
+      <div>
+        <small>DÜNYA MUTFAKLARI</small>
+        <h2 id="cuisines-heading">Yeni bir mutfağa yolculuk</h2>
+      </div>
+      <span class="section-note">Bir ülke seç, lezzetini keşfet</span>
     </div>
-  </div>
-
-  <div class="countries" id="countries">
-    <button class="country active" onclick="category('All',this)">🌍 All</button>
-    <button class="country" onclick="category('Italian',this)">🇮🇹 Italian</button>
-    <button class="country" onclick="category('Mexican',this)">🇲🇽 Mexican</button>
-    <button class="country" onclick="category('Indian',this)">🇮🇳 Indian</button>
-    <button class="country" onclick="category('Chinese',this)">🇨🇳 Chinese</button>
-    <button class="country" onclick="category('Turkish',this)">🇹🇷 Turkish</button>
-    <button class="country" onclick="category('Japanese',this)">🇯🇵 Japanese</button>
-    <button class="country" onclick="category('Thai',this)">🇹🇭 Thai</button>
-    <button class="country" onclick="category('French',this)">🇫🇷 French</button>
-    <button class="country" onclick="category('Greek',this)">🇬🇷 Greek</button>
-    <button class="country" onclick="favoritesPage(this)">♥ Favorites</button>
-  </div>
-
-  <div class="section-head">
-    <div>
-      <small>RECIPES WORTH SHARING</small>
-      <h2 id="heading">Popular Around the World</h2>
+    <div class="countries" id="countries">
+    <button class="country active" style="--cuisine-photo:url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=500&q=80')" onclick="category('All',this)" aria-label="Tüm mutfaklar">
+      <span class="flag">🌍</span><span class="country-label">Tüm mutfaklar</span>
+    </button>
+    <button class="country" style="--cuisine-photo:url('https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=500&q=80')" onclick="category('Italian',this)" aria-label="İtalyan mutfağı">
+      <span class="flag">🇮🇹</span><span class="country-label">İtalyan</span>
+    </button>
+    <button class="country" style="--cuisine-photo:url('https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=500&q=80')" onclick="category('Mexican',this)" aria-label="Meksika mutfağı">
+      <span class="flag">🇲🇽</span><span class="country-label">Meksika</span>
+    </button>
+    <button class="country" style="--cuisine-photo:url('https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=500&q=80')" onclick="category('Indian',this)" aria-label="Hint mutfağı">
+      <span class="flag">🇮🇳</span><span class="country-label">Hint</span>
+    </button>
+    <button class="country" style="--cuisine-photo:url('https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=500&q=80')" onclick="category('Chinese',this)" aria-label="Çin mutfağı">
+      <span class="flag">🇨🇳</span><span class="country-label">Çin</span>
+    </button>
+    <button class="country" style="--cuisine-photo:url('https://images.unsplash.com/photo-1529042410759-befb1204b468?auto=format&fit=crop&w=500&q=80')" onclick="category('Turkish',this)" aria-label="Türk mutfağı">
+      <span class="flag">🇹🇷</span><span class="country-label">Türk</span>
+    </button>
+    <button class="country" style="--cuisine-photo:url('https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&w=500&q=80')" onclick="category('Japanese',this)" aria-label="Japon mutfağı">
+      <span class="flag">🇯🇵</span><span class="country-label">Japon</span>
+    </button>
+    <button class="country" style="--cuisine-photo:url('https://images.unsplash.com/photo-1559314809-0d155014e29e?auto=format&fit=crop&w=500&q=80')" onclick="category('Thai',this)" aria-label="Tayland mutfağı">
+      <span class="flag">🇹🇭</span><span class="country-label">Tayland</span>
+    </button>
+    <button class="country" style="--cuisine-photo:url('https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=500&q=80')" onclick="category('French',this)" aria-label="Fransız mutfağı">
+      <span class="flag">🇫🇷</span><span class="country-label">Fransız</span>
+    </button>
+    <button class="country" style="--cuisine-photo:url('https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=500&q=80')" onclick="category('Greek',this)" aria-label="Yunan mutfağı">
+      <span class="flag">🇬🇷</span><span class="country-label">Yunan</span>
+    </button>
+    <button class="country favorite-filter" onclick="favoritesPage(this)" aria-label="Favori tarifler">
+      <span class="flag">♥</span><span class="country-label">Favorilerim</span>
+    </button>
     </div>
-    <span class="section-note">Time and difficulty are estimates</span>
-  </div>
+  </section>
 
-  <div id="status">Discovering delicious recipes...</div>
-  <div class="grid" id="grid"></div>
+  <section class="popular-section" id="popular" aria-labelledby="heading">
+    <div class="section-head">
+      <div>
+        <small id="collection-kicker">SOFRANDA YENİ KEŞİFLER</small>
+        <h2 id="heading">Dünyadan Popüler Tarifler</h2>
+      </div>
+      <span class="section-note">Süre ve zorluk bilgileri tahminidir</span>
+    </div>
+
+    <div id="status" role="status" aria-live="polite">Lezzetli tarifler yükleniyor…</div>
+    <div class="grid" id="grid"></div>
+  </section>
 </main>
 
 <footer>
   <strong>DÜNYAYI <span>YE.</span></strong>
-  <p>Discover the world, one recipe at a time.<br>
-  Made for food lovers everywhere.</p>
+  <p>Dünyayı, her tarifte yeniden keşfet.<br>
+  Dünya mutfağını sevenler için.</p>
 </footer>
 
 <script>
 const API='https://www.themealdb.com/api/json/v1/1/';
+const TRANSLATION_API='https://api.mymemory.translated.net/get';
 let current=[];
-let favorites=JSON.parse(localStorage.getItem('wf-favs')||'[]');
-let saved=JSON.parse(localStorage.getItem('wf-cache')||'{}');
+let favorites=[];
+let saved={};
+let activeSearch=0;
+
+const CUISINE_LABELS={
+ All:'Tüm mutfaklar',Italian:'İtalyan',Mexican:'Meksika',Indian:'Hint',
+ Chinese:'Çin',Turkish:'Türk',Japanese:'Japon',Thai:'Tayland',
+ French:'Fransız',Greek:'Yunan'
+};
+const AREA_LABELS={
+ American:'Amerikan',British:'Britanya',Canadian:'Kanada',Chinese:'Çin',
+ Croatian:'Hırvat',Dutch:'Hollanda',Egyptian:'Mısır',Filipino:'Filipin',
+ French:'Fransız',Greek:'Yunan',Indian:'Hint',Irish:'İrlanda',Italian:'İtalyan',
+ Jamaican:'Jamaika',Japanese:'Japon',Kenyan:'Kenya',Malaysian:'Malezya',
+ Mexican:'Meksika',Moroccan:'Fas',Polish:'Polonya',Portuguese:'Portekiz',
+ Russian:'Rus',Spanish:'İspanyol',Thai:'Tayland',Tunisian:'Tunus',
+ Turkish:'Türk',Ukrainian:'Ukrayna',Vietnamese:'Vietnam'
+};
+const CATEGORY_LABELS={
+ Beef:'Dana',Breakfast:'Kahvaltı',Chicken:'Tavuk',Dessert:'Tatlı',
+ Goat:'Keçi',Lamb:'Kuzu',Miscellaneous:'Diğer',Pasta:'Makarna',
+ Pork:'Domuz',Seafood:'Deniz ürünleri',Side:'Yan yemek',Starter:'Başlangıç',
+ Vegan:'Vegan',Vegetarian:'Vejetaryen'
+};
+const translationPromises=new Map();
+
+function readStorage(key,fallback){
+ try{
+  const raw=localStorage.getItem(key);
+  if(raw===null)return fallback;
+  const value=JSON.parse(raw);
+  if(Array.isArray(fallback))return Array.isArray(value)?value.map(String):fallback;
+  return value&&typeof value==='object'&&!Array.isArray(value)?value:fallback;
+ }catch(error){
+  return fallback;
+ }
+}
+favorites=readStorage('wf-favs',[]);
+saved=readStorage('wf-cache',{});
 
 function store(){
- try{localStorage.setItem('wf-cache',JSON.stringify(saved))}catch(e){}
+ try{
+  localStorage.setItem('wf-cache',JSON.stringify(saved));
+  return true;
+ }catch(error){
+  return false;
+ }
+}
+function saveFavorites(){
+ try{
+  localStorage.setItem('wf-favs',JSON.stringify(favorites));
+  return true;
+ }catch(error){
+  return false;
+ }
 }
 function safe(s){
  return String(s||'').replace(/[&<>"']/g,c=>({
  '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
  }[c]));
+}
+function areaLabel(area){
+ return AREA_LABELS[area]||area||'Dünya mutfağı';
+}
+function categoryLabel(category){
+ return CATEGORY_LABELS[category]||category||'Dünya mutfağı';
+}
+function splitTranslationText(text,maxLength=450){
+ const chunks=[];
+ let remaining=text;
+ while(remaining.length>maxLength){
+  let splitAt=remaining.lastIndexOf(' ',maxLength);
+  if(splitAt<maxLength*.6)splitAt=maxLength;
+  chunks.push(remaining.slice(0,splitAt));
+  remaining=remaining.slice(splitAt).trimStart();
+ }
+ if(remaining)chunks.push(remaining);
+ return chunks;
+}
+function decodeTranslation(text){
+ const field=document.createElement('textarea');
+ field.innerHTML=text;
+ return field.value;
+}
+function translateToTurkish(text){
+ const original=String(text||'');
+ if(!original.trim())return Promise.resolve({text:original,translated:true});
+ if(translationPromises.has(original))return translationPromises.get(original);
+ const translations=saved.translations&&typeof saved.translations==='object'&&!Array.isArray(saved.translations)
+  ?saved.translations:(saved.translations={});
+ if(translations[original]){
+  const cached=Promise.resolve({text:translations[original],translated:true});
+  translationPromises.set(original,cached);
+  return cached;
+ }
+ const translation=(async()=>{
+  try{
+   const chunks=splitTranslationText(original);
+   const translated=[];
+   for(const chunk of chunks){
+    const params=new URLSearchParams({q:chunk,langpair:'en|tr'});
+    const response=await fetch(`${TRANSLATION_API}?${params}`);
+    if(!response.ok)throw new Error('Çeviri hizmeti yanıt vermedi.');
+    const data=await response.json();
+    const value=data.responseData?.translatedText;
+    const confidence=Number(data.responseData?.match);
+    if(Number(data.responseStatus)!==200||!value||!Number.isFinite(confidence)||confidence<0.72){
+     throw new Error('Çeviri güven düzeyi yeterli değil.');
+    }
+    translated.push(decodeTranslation(value));
+   }
+   const result=translated.join(' ');
+   translations[original]=result;
+   store();
+   return {text:result,translated:true};
+  }catch(error){
+   return {text:original,translated:false};
+  }
+ })();
+ translationPromises.set(original,translation);
+ translation.then(result=>{
+  if(!result.translated&&translationPromises.get(original)===translation){
+   translationPromises.delete(original);
+  }
+ });
+ return translation;
+}
+async function translateList(texts,limit=4){
+ const results=new Array(texts.length);
+ let next=0;
+ const workers=Array.from({length:Math.min(limit,texts.length)},async()=>{
+  while(next<texts.length){
+   const index=next++;
+   results[index]=await translateToTurkish(texts[index]);
+  }
+ });
+ await Promise.all(workers);
+ return results;
 }
 function estimateRecipe(meal){
  let ingredientCount=0;
@@ -224,23 +477,29 @@ function estimateRecipe(meal){
   :30;
  const steps=(instructions.match(/[.!?](?:\s|$)/g)||[]).length;
  const difficulty=hasDetails&&(ingredientCount>=12||steps>=12||instructions.length>1800)
-  ?'Advanced'
+  ?'Zor'
   :hasDetails&&(ingredientCount>=7||steps>=7||instructions.length>900)
-   ?'Medium'
-   :'Easy';
+   ?'Orta'
+   :'Kolay';
  return {minutes,difficulty};
 }
 async function request(path,key){
  try{
   const response=await fetch(API+path);
-  if(!response.ok)throw Error();
+  if(!response.ok)throw new Error('TheMealDB isteği başarısız oldu.');
   const data=await response.json();
+  if(!data||(!Array.isArray(data.meals)&&data.meals!==null)){
+   throw new Error('TheMealDB yanıtı beklenen biçimde değil.');
+  }
   const result=data.meals||[];
   saved[key]=result;
   store();
-  return result;
- }catch(e){
-  return saved[key]||[];
+  return {meals:result,fromCache:false};
+ }catch(error){
+  if(Object.prototype.hasOwnProperty.call(saved,key)){
+   return {meals:saved[key],fromCache:true};
+  }
+  throw new Error('Tarif servisine şu anda ulaşılamıyor.',{cause:error});
  }
 }
 function renderCards(list){
@@ -251,23 +510,23 @@ function renderCards(list){
   const estimate=estimateRecipe(m);
   const isFavorite=favorites.includes(m.idMeal);
   return `
- <article class="card" role="button" tabindex="0"
+ <article class="card" data-meal-id="${id}" role="button" tabindex="0"
   onclick="openRecipe('${id}')"
   onkeydown="if(event.target===this&&(event.key==='Enter'||event.key===' ')){event.preventDefault();openRecipe('${id}')}">
  <div class="card-media">
-  <img src="${image}" alt="${name}" loading="lazy">
-  <button class="heart${isFavorite?' saved':''}" aria-label="${isFavorite?'Remove from':'Add to'} favorites"
+  <img src="${image}" alt="${name}" loading="lazy" onerror="this.style.display='none'">
+  <button class="heart${isFavorite?' saved':''}" aria-label="${isFavorite?'Favorilerden çıkar':'Favorilere ekle'}"
    aria-pressed="${isFavorite}"
    onclick="event.stopPropagation();toggleFavorite('${id}')">
    ${isFavorite?'♥':'♡'}
   </button>
  </div>
  <div class="card-info">
-  <span class="tag">${safe(m.strArea||'World cuisine')}</span>
-  <h3>${name}</h3>
+  <span class="tag">${safe(areaLabel(m.strArea))}</span>
+  <h3 data-meal-title>${name}</h3>
   <div class="card-meta">
-   <span>◷ <strong>~${estimate.minutes} min</strong></span>
-   <span>Difficulty: <strong>${estimate.difficulty}</strong></span>
+   <span>◷ <strong>~${estimate.minutes} dk</strong></span>
+   <span>Zorluk: <strong>${estimate.difficulty}</strong></span>
   </div>
  </div></article>`;
  }).join('');
@@ -278,77 +537,166 @@ function renderEditorChoice(list){
   :list;
  document.getElementById('editor-grid').innerHTML=renderCards(picks);
 }
+async function translateCardTitles(list){
+ const uniqueMeals=[...new Map(list.map(meal=>[meal.idMeal,meal])).values()];
+ const results=await translateList(uniqueMeals.map(meal=>meal.strMeal));
+ uniqueMeals.forEach((meal,index)=>{
+  const translated=results[index];
+  if(!translated.translated)return;
+  document.querySelectorAll('.card[data-meal-id]').forEach(card=>{
+   if(card.dataset.mealId===String(meal.idMeal)){
+    const title=card.querySelector('[data-meal-title]');
+    if(title)title.textContent=translated.text;
+   }
+  });
+ });
+}
 function render(list){
+ renderResults(list);
+}
+function renderResults(list,notice='',emptyMessage='Aramana uygun tarif bulunamadı.'){
  current=list;
  document.getElementById('status').textContent=
- list.length?'':'No recipes found. Try another search.';
+  list.length?(notice||''):(notice?`${notice} ${emptyMessage}`:emptyMessage);
+ document.getElementById('status').classList.toggle('error',Boolean(notice&&!list.length));
  document.getElementById('grid').innerHTML=renderCards(list);
- if(document.getElementById('heading').textContent==='Popular Around the World'){
+ if(document.getElementById('heading').textContent==='Dünyadan Popüler Tarifler'){
   renderEditorChoice(list);
  }
+ translateCardTitles(list);
+}
+function showError(message){
+ document.getElementById('status').textContent=message;
+ document.getElementById('status').classList.add('error');
+ document.getElementById('grid').innerHTML='';
 }
 async function category(name,button){
+ activeSearch++;
+ closeRecipe();
  document.querySelectorAll('.country').forEach(b=>b.classList.remove('active'));
  if(button)button.classList.add('active');
  document.getElementById('heading').textContent=
- name==='All'?'Popular Around the World':name+' Cuisine';
- document.getElementById('status').textContent='Finding recipes...';
+ name==='All'?'Dünyadan Popüler Tarifler':`${CUISINE_LABELS[name]||name} Mutfağı`;
+ document.getElementById('collection-kicker').textContent=
+ name==='All'?'SOFRANDA YENİ KEŞİFLER':`${(CUISINE_LABELS[name]||name).toLocaleUpperCase('tr-TR')} MUTFAĞINDAN`;
+ document.getElementById('status').textContent='Tarifler aranıyor…';
+ document.getElementById('status').classList.remove('error');
  document.getElementById('grid').innerHTML='';
- const list=name==='All'
- ?await request('search.php?s=','all')
- :await request('filter.php?a='+encodeURIComponent(name),name);
- render(list);
+ try{
+  const result=name==='All'
+   ?await request('search.php?s=','all')
+   :await request('filter.php?a='+encodeURIComponent(name),name);
+  renderResults(result.meals,result.fromCache?'Bağlantı kurulamadı; kayıtlı tarifler gösteriliyor.':'',
+   name==='All'?'Henüz tarif bulunamadı.':'Bu mutfakta henüz tarif bulunamadı.');
+ }catch(error){
+  showError('Tariflere şu anda ulaşılamıyor. İnternet bağlantını kontrol edip yeniden dene.');
+ }
 }
 async function searchRecipes(){
+ const searchId=++activeSearch;
  const q=document.getElementById('search').value.trim();
- if(!q)return;
- document.getElementById('heading').textContent='Search Results';
- document.getElementById('status').textContent='Searching...';
- render(await request('search.php?s='+encodeURIComponent(q),'search-'+q.toLowerCase()));
+ if(!q){
+  document.getElementById('heading').textContent='Tarif Ara';
+  document.getElementById('collection-kicker').textContent='ARAMA';
+  showError('Aramak istediğin yemek veya malzeme adını yaz.');
+  document.getElementById('search').focus();
+  return;
+ }
+ closeRecipe();
+ document.getElementById('heading').textContent='Arama Sonuçları';
+ document.getElementById('collection-kicker').textContent='ARAMA SONUÇLARI';
+ document.getElementById('status').textContent='Tarifler aranıyor…';
+ document.getElementById('status').classList.remove('error');
+ document.getElementById('grid').innerHTML='';
+ try{
+  const result=await request('search.php?s='+encodeURIComponent(q),'search-'+q.toLocaleLowerCase('tr-TR'));
+  if(searchId!==activeSearch)return;
+  renderResults(result.meals,
+   result.fromCache?'Bağlantı kurulamadı; bu arama için kayıtlı tarifler gösteriliyor.':'',
+   'Bu aramada tarif bulunamadı.');
+ }catch(error){
+  if(searchId===activeSearch){
+   showError('Arama sırasında tariflere ulaşılamadı. İnternet bağlantını kontrol edip yeniden dene.');
+  }
+ }
 }
 async function openRecipe(id){
  const box=document.getElementById('detail');
  box.style.display='block';
- box.innerHTML='<p>Preparing your recipe...</p>';
+ box.innerHTML='<p>Tarif hazırlanıyor…</p>';
  box.scrollIntoView({behavior:'smooth',block:'start'});
  let m=saved['meal-'+id]?.[0];
  if(!m){
-  const result=await request('lookup.php?i='+id,'meal-'+id);
-  m=result[0];
+  try{
+   const result=await request('lookup.php?i='+encodeURIComponent(id),'meal-'+id);
+   m=result.meals[0];
+  }catch(error){
+   box.innerHTML='<p>Tarif bilgisine şu anda ulaşılamıyor. İnternet bağlantını kontrol edip yeniden dene.</p>';
+   return;
+  }
  }
  if(!m){
-  box.innerHTML='<p>Recipe unavailable. Please try again online.</p>';
+  box.innerHTML='<p>Bu tarifin ayrıntıları bulunamadı.</p>';
   return;
  }
- let ingredients='';
+ const ingredientEntries=[];
  for(let i=1;i<=20;i++){
   const ingredient=m['strIngredient'+i];
   const measure=m['strMeasure'+i];
   if(ingredient&&ingredient.trim()){
-   ingredients+=`<li><span>${safe(ingredient)}</span><strong>${safe(measure)}</strong></li>`;
+   ingredientEntries.push({ingredient,measure});
   }
  }
  const estimate=estimateRecipe(m);
+ box.dataset.mealId=String(id);
  box.innerHTML=`
- <button class="back" onclick="closeRecipe()">← BACK TO RECIPES</button>
+ <button class="back" onclick="closeRecipe()">← Tariflere dön</button>
  <div class="detail-hero">
-  <img class="detail-image" src="${safe(m.strMealThumb)}" alt="${safe(m.strMeal)}">
+  <img class="detail-image" src="${safe(m.strMealThumb)}" alt="${safe(m.strMeal)}" onerror="this.style.display='none'">
   <div class="detail-summary">
-   <span class="eyebrow">${safe(m.strArea)} · ${safe(m.strCategory)}</span>
-   <h2>${safe(m.strMeal)}</h2>
-   <p class="detail-meta">~${estimate.minutes} min · ${estimate.difficulty} difficulty · estimates</p>
+   <span class="eyebrow">${safe(areaLabel(m.strArea))} · ${safe(categoryLabel(m.strCategory))}</span>
+   <h2 data-translation-title>${safe(m.strMeal)}</h2>
+   <p class="detail-meta">~${estimate.minutes} dk · ${estimate.difficulty} zorluk · tahmini</p>
    <div class="detail-actions">
     <button class="gold-btn" onclick="toggleFavorite('${safe(id)}')">
-     ${favorites.includes(id)?'♥ Saved to Favorites':'♡ Save Recipe'}
+     ${favorites.includes(id)?'♥ Favorilerden çıkar':'♡ Favorilere ekle'}
     </button>
-    ${m.strYoutube?`<a class="video-link" href="${safe(m.strYoutube)}" target="_blank" rel="noopener">Watch cooking video →</a>`:''}
+    ${m.strYoutube?`<a class="video-link" href="${safe(m.strYoutube)}" target="_blank" rel="noopener">Tarif videosunu izle →</a>`:''}
    </div>
   </div>
  </div>
  <div class="detail-content">
-  <section><h3>Ingredients</h3><ul>${ingredients||'<li>Ingredients are not available.</li>'}</ul></section>
-  <section><h3>Preparation</h3><p class="instructions">${safe(m.strInstructions||'Preparation instructions are not available.')}</p></section>
+  <section><h3>Malzemeler</h3><ul>${ingredientEntries.length?ingredientEntries.map((entry,index)=>
+   `<li><span data-translation-ingredient="${index}">${safe(entry.ingredient)}</span><strong>${safe(entry.measure)}</strong></li>`
+  ).join(''):'<li>Malzeme bilgisi bulunamadı.</li>'}</ul></section>
+  <section><h3>Hazırlanışı</h3><p class="instructions" data-translation-instructions>${safe(m.strInstructions||'Hazırlanış bilgisi bulunamadı.')}</p></section>
  </div>`;
+ const translationNote=document.createElement('p');
+ translationNote.className='translation-note';
+ translationNote.dataset.translationNote='';
+ translationNote.textContent='Tarif Türkçeye çevriliyor…';
+ box.querySelector('.detail-content').append(translationNote);
+ const originalTexts=[
+  m.strMeal,
+  ...ingredientEntries.map(entry=>entry.ingredient),
+  m.strInstructions||''
+ ];
+ const translations=await translateList(originalTexts);
+ if(box.dataset.mealId!==String(id))return;
+ const title=box.querySelector('[data-translation-title]');
+ if(title&&translations[0].translated)title.textContent=translations[0].text;
+ ingredientEntries.forEach((entry,index)=>{
+  const target=box.querySelector(`[data-translation-ingredient="${index}"]`);
+  const translated=translations[index+1];
+  if(target&&translated.translated)target.textContent=translated.text;
+ });
+ const instructionTranslation=translations[translations.length-1];
+ const instructions=box.querySelector('[data-translation-instructions]');
+ if(instructions&&instructionTranslation.translated)instructions.textContent=instructionTranslation.text;
+ const allTranslated=translations.every(item=>item.translated);
+ translationNote.textContent=allTranslated
+  ?'Türkçe otomatik çeviri · tarif kaynağındaki metinle farklılık gösterebilir.'
+  :'Bazı içerikler çevrilemedi; ilgili bölümlerde özgün metin gösteriliyor.';
 }
 function closeRecipe(){
  document.getElementById('detail').style.display='none';
@@ -356,34 +704,59 @@ function closeRecipe(){
 function toggleFavorite(id){
  favorites=favorites.includes(id)
  ?favorites.filter(x=>x!==id):[...favorites,id];
- localStorage.setItem('wf-favs',JSON.stringify(favorites));
- if(document.getElementById('heading').textContent==='My Favorites'){
-  favoritesPage();
+ const persisted=saveFavorites();
+ if(document.getElementById('heading').textContent==='Favorilerim'){
+  favoritesPage().then(()=>{
+   if(!persisted)showStorageWarning();
+  });
  }else{
   render(current);
   if(document.getElementById('detail').style.display==='block'){
    openRecipe(id);
   }
+  if(!persisted)showStorageWarning();
  }
+}
+function showStorageWarning(){
+ const status=document.getElementById('status');
+ status.textContent='Favori değişikliği bu oturumda geçerli, ancak tarayıcıya kaydedilemedi.';
+ status.classList.add('error');
 }
 async function favoritesPage(button){
+ activeSearch++;
+ closeRecipe();
  document.querySelectorAll('.country').forEach(b=>b.classList.remove('active'));
  if(button)button.classList.add('active');
- document.getElementById('heading').textContent='My Favorites';
- document.getElementById('status').textContent='Loading favorites...';
+ document.getElementById('heading').textContent='Favorilerim';
+ document.getElementById('collection-kicker').textContent='KİŞİSEL KOLEKSİYONUN';
+ document.getElementById('status').textContent='Favorilerin yükleniyor…';
+ document.getElementById('status').classList.remove('error');
  let list=[];
- for(const id of favorites){
-  let m=saved['meal-'+id]?.[0];
-  if(!m){
-   const result=await request('lookup.php?i='+id,'meal-'+id);
-   m=result[0];
+ let fromCache=false;
+ try{
+  for(const id of favorites){
+   let m=saved['meal-'+id]?.[0];
+   if(!m){
+    const result=await request('lookup.php?i='+encodeURIComponent(id),'meal-'+id);
+    m=result.meals[0];
+    fromCache=fromCache||result.fromCache;
+   }
+   if(m)list.push(m);
   }
-  if(m)list.push(m);
+ }catch(error){
+  showError('Favori tariflere şu anda ulaşılamıyor. İnternet bağlantını kontrol edip yeniden dene.');
+  return;
  }
- render(list);
+ renderResults(list,fromCache?'Bağlantı kurulamadı; kayıtlı tarifler gösteriliyor.':'',
+  favorites.length?'Favori tariflerin yüklenemedi.':'Henüz favori tarifin yok.');
 }
-document.getElementById('search').addEventListener('keydown',e=>{
- if(e.key==='Enter')searchRecipes();
+async function showFavorites(){
+ await favoritesPage(document.querySelector('.favorite-filter'));
+ document.getElementById('popular').scrollIntoView({behavior:'smooth',block:'start'});
+}
+document.getElementById('search-form').addEventListener('submit',e=>{
+ e.preventDefault();
+ searchRecipes();
 });
 category('All',document.querySelector('.country'));
 </script>
